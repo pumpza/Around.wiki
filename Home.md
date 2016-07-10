@@ -1,1 +1,1 @@
-Welcome to the Around wiki!
+Digital Ocean
